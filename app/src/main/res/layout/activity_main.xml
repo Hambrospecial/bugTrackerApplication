@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/mainScrollView"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="20dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tvHeader"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Bug Tracker"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:contentDescription="Bug Tracker screen title" />
+
+        <EditText
+            android:id="@+id/etTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Issue title"
+            android:inputType="text"
+            android:minHeight="48dp"
+            android:layout_marginTop="16dp" />
+
+        <EditText
+            android:id="@+id/etDescription"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Issue description"
+            android:inputType="textMultiLine"
+            android:minLines="3"
+            android:minHeight="80dp"
+            android:layout_marginTop="8dp" />
+
+        <EditText
+            android:id="@+id/etPriority"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Priority, e.g. High"
+            android:inputType="text"
+            android:minHeight="48dp"
+            android:layout_marginTop="8dp" />
+
+        <EditText
+            android:id="@+id/etStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Status, e.g. Open"
+            android:inputType="text"
+            android:minHeight="48dp"
+            android:layout_marginTop="8dp" />
+
+        <Button
+            android:id="@+id/btnCreateIssue"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Create Issue"
+            android:layout_marginTop="12dp" />
+
+        <Button
+            android:id="@+id/btnSyncIssues"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Sync Issues"
+            android:layout_marginTop="8dp" />
+
+        <TextView
+            android:id="@+id/tvIssues"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="No issues yet"
+            android:textSize="16sp"
+            android:layout_marginTop="20dp" />
+
+    </LinearLayout>
+
+</ScrollView>
